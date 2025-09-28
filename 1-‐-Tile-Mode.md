@@ -54,5 +54,9 @@ shown here
         }
     ]
 ```
-* Brushes work with coordinates starting from 0, 0 which on the top left corner of your tileset
+* Brushes work with coordinates starting from 0, 0 which starts on the top left corner of your tileset
 # ![coordinates example](https://i.imgur.com/I60Fx6t.png)
+* To add more variants of a tile to your brush simply add it to the table like so:
+```json
+"top" : [[x, y], [x, y], [x, y], [x, y], [x, y]]
+```
