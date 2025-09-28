@@ -10,5 +10,5 @@
 * Hold Left Mouse Button - Drag to select more than one tile
 * Ctrl + Left Mouse Button - Advanced tile selection
 
-# Misc
+## Misc
 * Clicking on the top left corner of the Selection Area and dragging it around will allow you to resize the window
