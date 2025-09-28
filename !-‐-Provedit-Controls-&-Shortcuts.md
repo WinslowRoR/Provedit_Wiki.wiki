@@ -8,9 +8,9 @@
 ![tile mode icon](https://i.imgur.com/k9tA0QJ.png) 
 2 - [Collision Mode](https://github.com/WinslowRoR/Provedit_Wiki/wiki/2-‐-Collision-Mode)
 ![collision mode icon](https://i.imgur.com/QYj5Rbz.png)
-3 - Object Mode
+3 - [Object Mode](https://github.com/WinslowRoR/Provedit_Wiki/wiki/3-‐-Object-Mode)
 ![object mode icon](https://i.imgur.com/77D5bze.png)
-4 - Selection Mode
+4 - [Selection Mode](https://github.com/WinslowRoR/Provedit_Wiki/wiki/4-‐-Selection-Mode)
 ![selection mode icon](https://i.imgur.com/eKsUkH2.png)
 * Ctrl + S - Save
 # ![save preview](https://i.imgur.com/YSTa1Gh.png)
