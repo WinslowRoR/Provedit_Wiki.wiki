@@ -38,3 +38,7 @@
 * Floor (Interactable Spawns Only)
 * * Same as Floor (Spawning Disabled) but interactables can occasionally spawn on this collision. Spawned Items target this collision
 # ![FISO_icon](https://i.imgur.com/AAuvZa6.png)
+
+## Controls
+Left Mouse Button - Draw Collisions
+Right Mouse Button - Delete/Erase Collisions
