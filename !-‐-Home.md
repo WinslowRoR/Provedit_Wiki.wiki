@@ -1,1 +1,1 @@
-Welcome to the Provedit_Wiki wiki!
+LURKERS BEGONE!!! This is a very work in progress thingy of mine!!!
