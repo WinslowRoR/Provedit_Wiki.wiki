@@ -22,3 +22,7 @@
 * * 200 to 299 : magma worm + background effects magma worm specifically is 220
 * * 300 to 399 : background tiles
 * * ~1000+ : the background
+
+## Layer Settings
+* Found by clicking on the cogwheel in a layer in the Layers Window
+* Allows you to change anything about a layer
