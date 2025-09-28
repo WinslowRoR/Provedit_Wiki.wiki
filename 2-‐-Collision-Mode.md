@@ -17,9 +17,11 @@
 
 * Boss Spawn Region
 * * This collision is used for spawning bosses like Colossus, Ancient Wisp, Lynx Totem and Ifrit
+# ![BSR_icon](https://i.imgur.com/BlD2ZXc.png)
 
 * Boss Spawn Region 2
 * * A Variant of Boss Spawn Region specifically for Ifrit, If this collision is present in your map Ifrit will prioritize to spawn on it otherwise it will just spawn on Boss Spawn Region
+# ![BSR2_icon](https://i.imgur.com/aFbsfuc.png)
 
 * Special Walls (Final Stage Doors)
 * * This collision is used below the UES Contact Light cargo doors
