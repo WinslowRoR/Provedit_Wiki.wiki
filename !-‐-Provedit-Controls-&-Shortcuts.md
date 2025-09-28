@@ -5,8 +5,8 @@
 #
 
 1 - [Tile Mode](https://github.com/WinslowRoR/Provedit_Wiki/wiki/1-‐-Tile-Mode)
-![tile mode icon](https://i.imgur.com/k9tA0QJ.png)
-2 - Collision Mode
+![tile mode icon](https://i.imgur.com/k9tA0QJ.png) 
+2 - [Collision Mode](https://github.com/WinslowRoR/Provedit_Wiki/wiki/2-‐-Collision-Mode)
 ![collision mode icon](https://i.imgur.com/QYj5Rbz.png)
 3 - Object Mode
 ![object mode icon](https://i.imgur.com/77D5bze.png)
