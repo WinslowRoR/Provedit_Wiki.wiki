@@ -35,13 +35,13 @@
 * Force AI actor inputs
 * * Collides with enemies, once an enemy collides with this object it will be forced to walk in a certain direction
 
-* Fields
-* * Width = number
-* * Height = number
-* * Walk left = boolean
-* * Walk right = boolean
-* * Climb up = boolean
-* * Climb down = boolean
+* * Fields
+* * * Width = number
+* * * Height = number
+* * * Walk left = boolean
+* * * Walk right = boolean
+* * * Climb up = boolean
+* * * Climb down = boolean
 
 Poison goop
 Spawns a trail of poisonous goop on the floor, damages both players and enemies
