@@ -12,11 +12,11 @@ WASD - Camera Movement
 4 - Selection Mode
 ![selection mode icon](https://i.imgur.com/eKsUkH2.png)
 * Ctrl + S - Save
-![save preview](https://i.imgur.com/YSTa1Gh.png)
+* ![save preview](https://i.imgur.com/YSTa1Gh.png)
 * Ctrl + Shift + S - Save As…
-![save as preview](https://i.imgur.com/B5ODgjh.png)
+* ![save as preview](https://i.imgur.com/B5ODgjh.png)
 * Ctrl + O - Load
-![load preview](https://i.imgur.com/PpGEpNn.png)
+* ![load preview](https://i.imgur.com/PpGEpNn.png)
 * Ctrl + G - Grid Toggle (Not recommended due to the grid being inaccurate)
 ![grid disabled](https://i.imgur.com/e1iIYXh.png)
 ![grid enabled](https://i.imgur.com/OaZDMwU.png)
