@@ -4,7 +4,7 @@
 * WASD / Middle Mouse Button - Camera Movement
 #
 
-1 - Tile Mode
+1 - [Tile Mode](https://github.com/WinslowRoR/Provedit_Wiki/wiki/Tile-Mode)
 ![tile mode icon](https://i.imgur.com/k9tA0QJ.png)
 2 - Collision Mode
 ![collision mode icon](https://i.imgur.com/QYj5Rbz.png)
