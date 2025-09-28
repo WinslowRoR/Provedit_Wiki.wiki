@@ -5,3 +5,4 @@
 # ![EXAMPLE_JSON](https://i.imgur.com/wodFoaZ.png)
 # ![example_files](https://i.imgur.com/arNt5Sj.png)
 ## Loading custom tilesets/assets in-game
+* When loading your map assets into the game make sure they load in *before* the .rorlvl itself! This is because when a .rorlvl file is loaded in it looks for all the assets, if it can't find them it will error.
