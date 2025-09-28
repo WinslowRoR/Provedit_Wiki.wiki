@@ -3,9 +3,11 @@
 ## List of collisions
 * Walls / Ceilings
 * * Used for the walls and ceilings of your map. Spawned Items, Respawn points don’t target this collision, can also be used for secret areas where you don't want the player to teleport too if they fall out of bounds.
+![WaC_icon](https://i.imgur.com/YrdTfQ8.png)
 
 * Floor (Spawning Enabled)
 * * Enemies and Interactables spawn on this collision. Spawned Items target this collision
+![SE_icon](https://i.imgur.com/JG3bos0.png)
 
 * Rope
 * * This collision is used for ropes, ladders and other climbable tiles
