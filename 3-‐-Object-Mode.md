@@ -34,7 +34,7 @@
 
 * Force AI actor inputs
 * * Collides with enemies, once an enemy collides with this object it will be forced to walk in a certain direction
-
+#
 * * Fields
 * * * Width = number
 * * * Height = number
@@ -43,14 +43,14 @@
 * * * Climb up = boolean
 * * * Climb down = boolean
 
-Poison goop
-Spawns a trail of poisonous goop on the floor, damages both players and enemies
+* Poison goop
+* * Spawns a trail of poisonous goop on the floor, damages both players and enemies
+#
+* * Fields
+* * * Width = number
 
-Fields
-Width = number
-
-Moving Platform
-Spawns a moving platform that the player sticks too. Needs the “[PATH] node” and “[PATH] root” objects present to work
+* Moving Platform
+* * Spawns a moving platform that the player sticks too. Needs the “[PATH] node” and “[PATH] root” objects present to work
 
 
 Fields
