@@ -13,4 +13,4 @@
 - Workspace
 - -
 ## Misc
-* Clicking on the top left corner of the Selection Area and dragging it around will allow you to resize the window
+* * Clicking on the top left corner of the Selection Area and dragging it around will allow you to resize the window
