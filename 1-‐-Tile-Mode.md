@@ -19,3 +19,8 @@
 * Change how many tiles will be drawn when placing down tiles (useful for filling in terrain!)
 ## Misc
 * Clicking on the top left corner of the Selection Area and dragging it around will allow you to resize the window
+
+# Brush Tool
+* DISCLAIMER: NONE OF THE VANILLA TILESETS UTILIZE THIS FEATURE, IF YOU WANT TO USE THIS YOU HAVE TO MAKE YOUR OWN BRUSH INSIDE THE .JSON OF A TILESET
+* Automatically draws and connects tiles together
+# ![img](https://i.imgur.com/47Bxh87.png)
