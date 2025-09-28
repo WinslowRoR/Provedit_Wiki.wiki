@@ -1,10 +1,10 @@
 # Pencil Tool
 
 ### Selection Area 
+* This is where you will selection your tiles while in the Tile Mode
 # ![img](https://i.imgur.com/HfPrs3r.png)
 
 ## Controls
-
 * Selection Area
 * * Middle Mouse Button - Drag tileset in selection area
 * * Left Mouse Button - Select tile in tileset
