@@ -3,3 +3,4 @@
 ![preview_json](https://i.imgur.com/kCf1RYF.png)
 *Desolate Forest tileset .json file example*
 ![EXAMPLE_JSON](https://i.imgur.com/wodFoaZ.png)
+![example_files](https://i.imgur.com/arNt5Sj.png)
