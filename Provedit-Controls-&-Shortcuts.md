@@ -18,8 +18,8 @@ WASD - Camera Movement
 * Ctrl + O - Load
 # ![load preview](https://i.imgur.com/PpGEpNn.png)
 * Ctrl + G - Grid Toggle (Not recommended due to the grid being inaccurate)
-![grid disabled](https://i.imgur.com/e1iIYXh.png)
-![grid enabled](https://i.imgur.com/OaZDMwU.png)
+# ![grid disabled](https://i.imgur.com/e1iIYXh.png)
+# ![grid enabled](https://i.imgur.com/OaZDMwU.png)
 * Ctrl + J - Collision Visibility Toggle
-![collision visibility off](https://i.imgur.com/QZoT9xx.png)
-![collision visibility on](https://i.imgur.com/joOQPEQ.png)
+# ![collision visibility off](https://i.imgur.com/QZoT9xx.png)
+# ![collision visibility on](https://i.imgur.com/joOQPEQ.png)
