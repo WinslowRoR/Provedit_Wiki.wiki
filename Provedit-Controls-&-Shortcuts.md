@@ -2,7 +2,6 @@
 ## All ProvEdit Controls
 
 * WASD / Middle Mouse Button - Camera Movement
-
 #
 
 1 - Tile Mode
