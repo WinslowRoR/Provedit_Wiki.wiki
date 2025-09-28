@@ -17,3 +17,8 @@
 * * Offsets a background element by pixels, useful when needing specific positions for a background
 * Offset X, Y %
 * * Offsets where the background element is on the camera, If the % is at 1 the background element will be always on the right side of your screen, do note that because every background element has it's origin on the top left corner it will go out of the camera view, to fix this use the Offset X, Y
+* Speed X, Y
+* * Makes backgrounds move, used for Ancient Valley and Temple of the Elders Clouds and Magma Barracks Lava
+
+### Background Color
+* Used for when your sky is a solid color so you don't have to create a whole sprite for it works with RGB values
