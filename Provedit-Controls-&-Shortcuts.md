@@ -1,7 +1,7 @@
 
-All ProvEdit Controls
+## All ProvEdit Controls
 
-WASD - Camera Movement
+* WASD / Middle Mouse Button - Camera Movement
 
 1 - Tile Mode
 ![tile mode icon](https://i.imgur.com/k9tA0QJ.png)
