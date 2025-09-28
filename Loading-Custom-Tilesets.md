@@ -1,0 +1,4 @@
+
+* All of provedit’s assets are loaded in with .json files. To load a tileset into provedit you need to have an .png of your tileset in the “tilesets” folder in provedit’s directory (rorr-provedit/resources/editor/tilesets) and a .json file in the same directory
+# ![preview_json](https://i.imgur.com/kCf1RYF.png)
+**Desolate Forest tileset .json file example**
