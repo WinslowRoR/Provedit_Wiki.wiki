@@ -1,7 +1,7 @@
 # Pencil Tool
 
 ### Selection Area 
-* This is where you will selection your tiles while in the Tile Mode
+* This is where you will select your tiles while in the Tile Mode
 # ![img](https://i.imgur.com/HfPrs3r.png)
 
 ## Controls
@@ -13,5 +13,9 @@
 * Workspace
 * * Left Mouse Button - Place/Draw a Tile
 * * Right Mouse Button - Delete/Erase a Tile
+## Randomize Option
+* The randomize option will take all the tiles you have selected and will randomly pick which tile to draw from your selection
+## Size Option
+* Change how many tiles will be drawn when placing down tiles (useful for filling in terrain!)
 ## Misc
 * Clicking on the top left corner of the Selection Area and dragging it around will allow you to resize the window
