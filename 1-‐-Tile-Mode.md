@@ -32,24 +32,27 @@
 * Change what brush you are using, useful when you got multiple terrain types
 
 ## How to setup a brush?
+* Brushes in Provedit are setup inside the .json file of a tileset, to make one make a "brushes" field inside your .json and inside it put the fields
+shown here
 ```json
     "brushes" : [
         {
             "name" : "Base",
-            "middle" : [[1, 2]],
-            "left" : [[0, 2]],
-            "right" : [[2, 2]],
-            "top" : [[1, 1], [3, 4], [8, 7], [9, 7]],
-            "bottom" : [[1, 3]],
-            "topLeft" : [[0, 1], [2, 4]],
-            "topRight" : [[2, 1], [4, 4]],
-            "bottomLeft" : [[0, 3]],
-            "bottomRight" : [[2, 3]],
-            "cornerTopLeft" : [[5, 3]],
-            "cornerTopRight" : [[3, 3]],
-            "cornerBottomLeft" : [[5, 1]],
-            "cornerBottomRight" : [[3, 1]]
+            "middle" : [[x, y]],
+            "left" : [[x, y]],
+            "right" : [[x, y]],
+            "top" : [[x, y]],
+            "bottom" : [[x, y]],
+            "topLeft" : [[x, y]],
+            "topRight" : [[x, y]],
+            "bottomLeft" : [[x, y]],
+            "bottomRight" : [[x, y]],
+            "cornerTopLeft" : [[x, y]],
+            "cornerTopRight" : [[x, y]],
+            "cornerBottomLeft" : [[x, y]],
+            "cornerBottomRight" : [[x, y]]
         }
     ]
-}
 ```
+* Brushes work with coordinates starting from 0, 0 which on the top left corner of your tileset
+# ![coordinates example](https://i.imgur.com/I60Fx6t.png)
