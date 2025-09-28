@@ -14,7 +14,7 @@
 * * Left Mouse Button - Place/Draw a Tile
 * * Right Mouse Button - Delete/Erase a Tile
 ## Randomize Option
-* The randomize option will take all the tiles you have selected and will randomly pick which tile to draw from your selection
+* Takes all the tiles you have selected and will randomly pick which tile to draw from your selection
 ## Size Option
 * Change how many tiles will be drawn when placing down tiles (useful for filling in terrain!)
 ## Misc
