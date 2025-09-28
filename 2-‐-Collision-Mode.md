@@ -25,12 +25,16 @@
 
 * Special Walls (Final Stage Doors)
 * * This collision is used below the UES Contact Light cargo doors
+# ![SW_icon](https://i.imgur.com/p7tTdfv.png)
 
 * Special Floor (Final Boss Arena)
 * * This collision is used by Providence so he can teleport around
+# ![SF_icon](https://i.imgur.com/NYAHocH.png)
 
 * Floor (Spawning Disabled)
 * * This collision is used for the ground where you want nothing to spawn, you can still spawn on this collision though if you fall out of bounds. Spawned Items target this collision
+# ![FSD_icon](https://i.imgur.com/RRqQfMQ.png)
 
 * Floor (Interactable Spawns Only)
 * * Same as Floor (Spawning Disabled) but interactables can occasionally spawn on this collision. Spawned Items target this collision
+# ![FISO_icon](https://i.imgur.com/AAuvZa6.png)
