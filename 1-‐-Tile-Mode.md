@@ -1,6 +1,6 @@
 # Pencil Tool
 
-### Selection Area 
+## Selection Area 
 * This is where you will select your tiles while in the Tile Mode
 # ![img](https://i.imgur.com/HfPrs3r.png)
 
