@@ -16,11 +16,11 @@
 # ![R_icon](https://i.imgur.com/hOuZWZF.png)
 
 * Boss Spawn Region
-* * This collision is used for spawning bosses like Colossus, Ancient Wisp, Lynx Totem and Ifrit
+* * This collision is used for spawning bosses like Colossus, Ancient Wisp, Lynx Totem and Ifrit. Covers 15 tiles on the X axis.
 # ![BSR_icon](https://i.imgur.com/BlD2ZXc.png)
 
 * Boss Spawn Region 2
-* * A Variant of Boss Spawn Region specifically for Ifrit, If this collision is present in your map Ifrit will prioritize to spawn on it otherwise it will just spawn on Boss Spawn Region
+* * A Variant of Boss Spawn Region specifically for Ifrit, If this collision is present in your map Ifrit will prioritize to spawn on it otherwise it will just spawn on Boss Spawn Region. Covers 15 tiles on the X axis.
 # ![BSR2_icon](https://i.imgur.com/aFbsfuc.png)
 
 * Special Walls (Final Stage Doors)
