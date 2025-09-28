@@ -46,472 +46,475 @@
 * Poison goop
 * * Spawns a trail of poisonous goop on the floor, damages both players and enemies
 
-* * Fields
-* * * Width = number
+* Fields
+* * Width = number
 #
 * Moving Platform
 * * Spawns a moving platform that the player sticks too. Needs the “[PATH] node” and “[PATH] root” objects present to work
 
+* Fields
+* * Width = number
+* * Path ID = number
+#
+* [ACTION] add trials points!
+* * Object used to add points to a trial via the activation of a trigger
+#
+* [ACTION] trigger action delay
+* * Object used to delay the activation of a trigger
+#
+* [ACTION] spawn enemy
+* * Object used to spawn enemies via the use of a trigger object
+#
+* [ACTION] spawn pickup
+* * Object used to spawn items via the use of a trigger object
+#
+* [TRIGGER] enemy
+* * A collision trigger specifically for enemies, once an enemy steps inside this trigger it will activate
+#
+* [TRIGGER] finish line
+* * BLABLABLA
+#
+* [TRIGGER] kill volume
+* * A kill trigger, kills anything that walks inside it.
 
-Fields
-Width = number
-Path ID = number
+* Fields
+* * Kill Allies = boolean
+* * Kill Enemies = boolean
+* * Trigger name = string
+* * Width = number
+* * Height = number
 #
-[ACTION] add trials points!
-Object used to add points to a trial via the activation of a trigger
+* [TRIGGER] player
+* * A collision trigger specifically for players, once a player steps inside this trigger it will activate
 #
-[ACTION] trigger action delay
-Object used to delay the activation of a trigger
-#
-[ACTION] spawn enemy
-Object used to spawn enemies via the use of a trigger object
-#
-[ACTION] spawn pickup
-Object used to spawn items via the use of a trigger object
-#
-[TRIGGER] enemy
-A collision trigger specifically for enemies, once an enemy steps inside this trigger it will activate
-#
-[TRIGGER] finish line
-BLABLABLA
-#
-[TRIGGER] kill volume
-A kill trigger, kills anything that walks inside it.
+* [CONTROLLER] layer sine controller
+* * Controller responsible for making layers bop up and down this is used for the floating rocks in the judgement and the floating islands in sky meadow
 
-Fields
-Kill Allies = boolean
-Kill Enemies = boolean
-Trigger name = string
-Width = number
-Height = number
-#
-[TRIGGER] player
-A collision trigger specifically for players, once a player steps inside this trigger it will activate
-#
-[CONTROLLER] layer sine controller
-Controller responsible for making layers bop up and down this is used for the floating rocks in the judgement and the floating islands in sky meadow
+* Fields
+* * Layer names (seperate with |) = string
+* * Rate (0-100) = number
+* * Scale (pixels) = number
+* * Offset (0-100) = number
+* * Type = number
 
-Fields
-Layer names (seperate with |) = string
-Rate (0-100) = number
-Scale (pixels) = number
-Offset (0-100) = number
-Type = number
+* * NOTE: Type does nothing 
+#
+* OOB warp node
+* * This node is used as a “set spawn” for when you fall out of bounds, normally if you fall out of bounds you spawn at the nearest collision but if this node is present in your stage it will prioritize looking for the node instead, when the nearest node is found it will teleport you to it.
+#
+* Acrid’s Cage
+* * Acrid’s Cage interactable found in Sunken Tombs
+#
+* Skill Hint
+* * Shows a visual hint of the selected survivors skill
 
-NOTE: Type does nothing 
+* Fields
+* * Skill Index = number
+* * Angle = number
 #
-OOB warp node
-This node is used as a “set spawn” for when you fall out of bounds, normally if you fall out of bounds you spawn at the nearest collision but if this node is present in your stage it will prioritize looking for the node instead, when the nearest node is found it will teleport you to it.
-#
-Acrid’s Cage
-Acrid’s Cage interactable found in Sunken Tombs
-#
-Skill Hint
-Shows a visual hint of the selected survivors skill
+* Arrow sign
+* * A visual of an arrow sign
 
-Fields
-Skill Index = number
-Angle = number
+* Fields
+* * Angle = number
+* * Arrow Count = number
 #
-Arrow sign
-A visual of an arrow sign
+* Artifact (Command)
+* * Pickup version of the command artifact
+#
+* Artifact (Enigma)
+* * Pickup version of the enigma artifact
+#
+* Artifact (Honor)
+* * Pickup version of the Honor artifact
+#
+* Artifact (Spirit)
+* * Pickup version of the Spirit artifact
+#
+* Artifact (Spite)
+* * Pickup version of the Spite artifact
+#
+* Artifact Golem Spawn
+* * Spawn location for the Cognation Artifact Golem
+#
+* Artifact Shard 1
+* * Dissonance Artifact Shard (Sunken Tombs)
+#
+* Artifact Shard 2
+* * Dissonance Artifact Shard (Ancient Valley)
+#
+* Artifact Shard 3
+* * Dissonance Artifact Shard (Hive Cluster)
+#
+* Artifact Shard 4
+* * Dissonance Artifact Shard (Magma Barracks)
+#
+* Artifact Sound Activator
+* * Trigger. When a player walks into it, the artifact sound will play!
+#
+* Artifact Spawn Location
+* * Spawn Location for a set artifact!
 
-Fields
-Angle = number
-Arrow Count = number
+* Fields
+* * Spawned Object = namespace:object
 #
-Artifact (Command)
-Pickup version of the command artifact
-#
-Artifact (Enigma)
-Pickup version of the enigma artifact
-#
-Artifact (Honor)
-Pickup version of the Honor artifact
-#
-Artifact (Spirit)
-Pickup version of the Spirit artifact
-#
-Artifact (Spite)
-Pickup version of the Spite artifact
-#
-Artifact Golem Spawn
-Spawn location for the Cognation Artifact Golem
-#
-Artifact Shard 1
-Dissonance Artifact Shard (Sunken Tombs)
-#
-Artifact Shard 2
-Dissonance Artifact Shard (Ancient Valley)
-#
-Artifact Shard 3
-Dissonance Artifact Shard (Hive Cluster)
-#
-Artifact Shard 4
-Dissonance Artifact Shard (Magma Barracks)
-#
-Artifact Sound Activator
-Trigger. When a player walks into it, the artifact sound will play!
-#
-Artifact Spawn Location
-Spawn Location for a set artifact!
+* Artifact Spawn Switch
+* * Artifact Switch used in Dried Lake, If one or all switches present in the stage are pressed they will activate the Artifact Spawn Location object
 
-Fields
-Spawned Object = namespace:object
+* Fields
+* * Sprite = sprite
+* * Timer (Frames) = number
 #
-Artifact Spawn Switch
-Artifact Switch used in Dried Lake, If one or all switches present in the stage are pressed they will activate the Artifact Spawn Location object
+* Artifact Wall Display
+* * Artifact Display used in the Risk of Rain stage, shows every artifact and highlights those that are activated
+#
+* SECRET ZONE
+* * Trigger. Turns any entity that steps inside it black. Returns any entity to normal once it leaves the trigger
 
-Fields
-Sprite = sprite
-Timer (Frames) = number
-#
-Artifact Wall Display
-Artifact Display used in the Risk of Rain stage, shows every artifact and highlights those that are activated
-#
-SECRET ZONE
-Trigger. Turns any entity that steps inside it black. Returns any entity to normal once it leaves the trigger
+* Tip: This trigger is used for when you walk inside tiles! USE IT!
 
-Tip: This trigger is used for when you walk inside tiles! USE IT!
-
-Fields
-Width = number
-Height = number
+* Fields
+* * Width = number
+* * Height = number
 #
-[PATH] node
-NEEDS [PATH] ROOT TO WORK! 
+* [PATH] node
+* * NEEDS [PATH] ROOT TO WORK! 
 
-Works by taking the coordinates of [PATH] root and every [PATH] node in the map and then travels an object from point A’s coordinates (root) to Point B’s coordinates (node)
+* * Works by taking the coordinates of [PATH] root and every [PATH] node in the map and then travels an object from point A’s coordinates (root) to Point B’s coordinates (node)
 #
-[PATH] root
+* [PATH] root
 #
 
-Small Barrel
-Small Barrel found on stages
+* Small Barrel
+* * Small Barrel found on stages
 #
-Large Barrel
-Large Barrel found on stages
+* Large Barrel
+* * Large Barrel found on stages
 #
-Golden Barrel
-Golden Barrel found on the final stage. Drops keycard
+* Golden Barrel
+* * Golden Barrel found on the final stage. Drops keycard
 #
-Pot
-Secret Pot that drops the broken battery for the Robomando Achievement
+* Pot
+* * Secret Pot that drops the broken battery for the Robomando Achievement
 #
-Blastdoor (foreground)
-Blastdoor object present in the final level of the game (renders above tiles)
+* Blastdoor (foreground)
+* * Blastdoor object present in the final level of the game (renders above tiles)
 
-Fields
-Subimage (from 0) = number
+* Fields
+* * Subimage (from 0) = number
 #
-Blastdoor Activator
-Blastdoor activator object present in the final level of the game
+* Blastdoor Activator
+* * Blastdoor activator object present in the final level of the game
 
-Fields
-Elapsed Time (Frames) = number
+* Fields
+* * Elapsed Time (Frames) = number
 #
-Blastdoor
-Blastdoor object present in the final level of the game (renders below tiles)
+* Blastdoor
+* * Blastdoor object present in the final level of the game (renders below tiles)
 
-Fields
-Subimage (from 0) = number
+* Fields
+* * Subimage (from 0) = number
 #
-Bloated Survivor
-Bloated Survivor object present in Hive Cluster (unlocks Dead Man’s Foot item)
+* Bloated Survivor
+* * Bloated Survivor object present in Hive Cluster (unlocks Dead Man’s Foot item)
 #
-COLLISION - Half Tile
-Half of a collision tile (No Spawning Enabled)
+* COLLISION - Half Tile
+* * Half of a collision tile (No Spawning Enabled)
 #
-Boar Beach Entrance
-Boar Beach Entrance present in Ancient Valley Variant 1
+* Boar Beach Entrance
+* * Boar Beach Entrance present in Ancient Valley Variant 1
 
-Fields
-Allow Teleporting = boolean
-Visible = boolean
+* Fields
+* * Allow Teleporting = boolean
+* * Visible = boolean
 #
-Boarlit
-Boarlit enemy object
+* Boarlit
+* * Boarlit enemy object
 #
-Blastdoor (Broken)
-Purely cosmetic Blastdoor object
+* Blastdoor (Broken)
+* * Purely cosmetic Blastdoor object
 #
-Small Chest
-A small chest object, openable by players and has a lower price when present in a level past stage 1
+* Small Chest
+* * A small chest object, openable by players and has a lower price when present in a level past stage 1
 #
-Large Chest
-A large chest object, openable by players and has a lower price when present in a level past stage 1
+* Large Chest
+* * A large chest object, openable by players and has a lower price when present in a level past stage 1
 #
-Item Shop
-An Item shop object, openable by players and has a lower price when present in a level past stage 1
+* Item Shop
+* * An Item shop object, openable by players and has a lower price when present in a level past stage 1
 #
-Item Roulette
-An Item Roulette object, openable by players and has a lower price when present in a level past stage 1
+* Item Roulette
+* * An Item Roulette object, openable by players and has a lower price when present in a level past stage 1
 #
-Golden Chest
-A golden chest object, openable by players and has a lower price when present in a level past stage 1
+* Golden Chest
+* * A golden chest object, openable by players and has a lower price when present in a level past stage 1
 #
-Rift Chest
-Rift Chest present at the prism spot on the final stage of the game (Risk of Rain) carries a use item into a next playthrough
+* Rift Chest
+* * Rift Chest present at the prism spot on the final stage of the game (Risk of Rain) carries a use item into a next playthrough
 #
-Sand Crab
-Sand Crab enemy object
+* Sand Crab
+* * Sand Crab enemy object
 #
-Cutscene - HD Bars
-object carried over from Risk of Rain 1, responsible for the black bars in the games intro (completely unused in Risk of Rain Returns and has no function aka DOES NOT WORK!)
+* Cutscene - HD Bars
+* * object carried over from Risk of Rain 1, responsible for the black bars in the games intro (completely unused in Risk of Rain Returns and has no function aka DOES NOT WORK!)
 #
-Cutscene - Controller
-object carried over from Risk of Rain 1, responsible for controlling the games intro (completely unused in Risk of Rain Returns and has no function aka DOES NOT WORK!)
+* Cutscene - Controller
+* * object carried over from Risk of Rain 1, responsible for controlling the games intro (completely unused in Risk of Rain Returns and has no function aka DOES NOT WORK!)
 #
-Cutscene - Typewriter
-object carried over from Risk of Rain 1, responsible for the text in the games intro (completely unused in Risk of Rain Returns and has no function aka DOES NOT WORK!)
+* Cutscene - Typewriter
+* * object carried over from Risk of Rain 1, responsible for the text in the games intro (completely unused in Risk of Rain Returns and has no function aka DOES NOT WORK!)
 #
-Dancing Golem
-Dancing Golems found at the bottom of the final stage of the game
-#
-Destroyable Floor
-Destroyable Floor present in Sky Meadow
-#
-Destroyable Wall
-Destroyable Wall present in Dried Lake
-#
-Direseeker
-Direseeker enemy object present in Magma Barracks
-#
-Distortion Artifact Switch
-Distortion Artifact Switch present in Damp Caverns
-#
-Basic Drone
-Purchasable Broken Basic Drone Interactable found through out the game 
-#
-Attack Drone
-Purchasable Broken Attack Drone Interactable found through out the game 
-#
-Missile Drone
-Purchasable Broken Missile Drone Interactable found through out the game 
-#
-Healing Drone
-Purchasable Broken Healing Drone Interactable found through out the game 
-#
-Laser Drone
-Purchasable Broken Laser Drone Interactable found through out the game 
-#
-Flame Drone
-Purchasable Broken Flame Drone Interactable found through out the game 
-#
-Medical Drone
-Purchasable Broken Medical Drone Interactable found through out the game 
-#
-Dust Particle Spawner (Cone, Down)
-Dust particle, sends circular transparent particles down in a cone
-#
-Dust Particle Spawner (Wide)
-Dust particle, spawns circular transparent particles on the floor
-#
-Elder Lemurian
-Elder Lemurian enemy object
-#
-Equipment Chest (Inactive)
-Equipment Chest used in the final stage of the game
-#
-Escape Pod (Stage Entrance)
-Escape Pod used when starting a playthrough, when placed it will act as a set spawn point for the players
-#
-Fade In
-Unknown function but going by RoR1 objects it makes a black fade out effect essencially mimcking what happens when you enter a new stage
-#
-Fake Chest
-A
-#
-Gauss Cannon (Inactive)
-A
-#
-General Object
-Object used for decoration can be set to any sprite and is able to be animated
+* Dancing Golem
+* * Dancing Golems found at the bottom of the final stage of the game
 
-Fields
-Sprite = sprite
-Subimage (from 0) = number
-Animate = boolean
+* Fields
+* * Sprite = sprite
+* * XScale = number
 #
-Geyser (Weak)
-A weaker version of the geyser
+* Destroyable Floor
+* * Destroyable Floor present in Sky Meadow
 #
-Geyser
-A normal geyser object used through out the entire game
+* Destroyable Wall
+* * Destroyable Wall present in Dried Lake
 #
-Glowing Rope
-Glowing Ropes present in Hive Cluster
+* Direseeker
+* * Direseeker enemy object present in Magma Barracks
 #
-Greater Wisp
+* Distortion Artifact Switch
+* * Distortion Artifact Switch present in Damp Caverns
 #
-GROUND_NO_SPAWN_2
-An unused no spawn collision (has wacky collision)
+* Basic Drone
+* * Purchasable Broken Basic Drone Interactable found through out the game 
 #
-GROUND_NO_SPAWN_3
-A different unused no spawn collision (has wacky collision)
+* Attack Drone
+* * Purchasable Broken Attack Drone Interactable found through out the game 
 #
-Gun Chest
-A
+* Missile Drone
+* * Purchasable Broken Missile Drone Interactable found through out the game 
 #
-Hidden HAN-D
-Hidden HAN-D door used in the final stage of the game, unlocks HAN-D
+* Healing Drone
+* * Purchasable Broken Healing Drone Interactable found through out the game 
 #
-Iron Boarlit
-An Iron Boarlit enemy object. Drops the White Undershirt (M)
+* Laser Drone
+* * Purchasable Broken Laser Drone Interactable found through out the game 
 #
-Keycard Door
-Keycard door object present in the final stage of the game, needs a keycard to be opened
+* Flame Drone
+* * Purchasable Broken Flame Drone Interactable found through out the game 
 #
-Keycard Room Sign
-Unused Keycard Room Sign object carried over from Risk of Rain 1 (it was unused in favour of using actual tiles for the signs)
+* Medical Drone
+* * Purchasable Broken Medical Drone Interactable found through out the game 
+#
+* Dust Particle Spawner (Cone, Down)
+* * Dust particle, sends circular transparent particles down in a cone
+#
+* Dust Particle Spawner (Wide)
+* * Dust particle, spawns circular transparent particles on the floor
+#
+* Elder Lemurian
+* * Elder Lemurian enemy object
+#
+* Equipment Chest (Inactive)
+* * Equipment Chest used in the final stage of the game
+#
+* Escape Pod (Stage Entrance)
+* * Escape Pod used when starting a playthrough, when placed it will act as a set spawn point for the players
+#
+* Fade In
+* * Unknown function but going by RoR1 objects it makes a black fade out effect essencially mimicking what happens when you enter a new stage
+#
+* Fake Chest
+* * A
+#
+* Gauss Cannon (Inactive)
+* * A
+#
+* General Object
+* * Object used for decoration can be set to any sprite and is able to be animated
 
-Fields
-Subimage (from 0) = number
+* Fields
+* * Sprite = sprite
+* * Subimage (from 0) = number
+* * Animate = boolean
 #
-Lava Collision
-Lava Collision object present in Magma Barracks, hurts the player (ouch)
-Is used by Cremator for navigation (if enabled)
+* Geyser (Weak)
+* * A weaker version of the geyser
+#
+* Geyser
+* * A normal geyser object used through out the entire game
+#
+* Glowing Rope
+* * Glowing Ropes present in Hive Cluster
+#
+* Greater Wisp
+#
+* GROUND_NO_SPAWN_2
+* * An unused no spawn collision (has wacky collision)
+#
+* GROUND_NO_SPAWN_3
+* * A different unused no spawn collision (has wacky collision)
+#
+* Gun Chest
+* * A
+#
+* Hidden HAN-D
+* * Hidden HAN-D door used in the final stage of the game, unlocks HAN-D
+#
+* Iron Boarlit
+* * An Iron Boarlit enemy object. Drops the White Undershirt (M)
+#
+* Keycard Door
+* * Keycard door object present in the final stage of the game, needs a keycard to be opened
+#
+* Keycard Room Sign
+* * Unused Keycard Room Sign object carried over from Risk of Rain 1 (it was unused in favour of using actual tiles for the signs)
 
-Fields
-Width (in tiles) = number
-Round Visual Glow = boolean
-Allow Cremator Spawn = boolean
+* Fields
+* * Subimage (from 0) = number
 #
-Lava VFX Only
-Lava VFX present in Magma Barracks, has a wavy distortion effect and a glow
+* Lava Collision
+* * Lava Collision object present in Magma Barracks, hurts the player (ouch)
+* * Is used by Cremator for navigation 
 
-Fields
-Width (in tiles) = number
-Round Visual Glow = boolean
+* Fields
+* * Width (in tiles) = number
+* * Round Visual Glow = boolean
+* * Allow Cremator Spawn = boolean
 #
-Lemurian
-A
-#
-Lesser Wisp
-A
-#
-Light Ray (Foreground)
-A light ray object, renders above tiles
-#
-Light Ray
-A light ray object, renders below tiles
-#
-Medical Cabinet
-A
-#
-Medical Thing (Inactive)
-A
-#
-Miner’s Escape Pod
-Miners Escape Pod present in Magma Barracks’s Direseeker spot, has no use and is purely cosmetic
-#
-Monitor
-Monitor Object present in the final stage of the game, used as a decoration
+* Lava VFX Only
+* * Lava VFX present in Magma Barracks, has a wavy distortion effect and a glow
 
-Fields
-Sprite = sprite
+* Fields
+* * Width (in tiles) = number
+* * Round Visual Glow = boolean
 #
-Mu Construct Spawn Location
-Mu Contruct Spawn location present in Desolate Forest, does not appear if Mu Construct is already unlocked
+* Lemurian
+* * A
 #
-Mushrum
-A
+* Lesser Wisp
+* * A
 #
-NO NAV HERE
-Prevents enemies from walking past this object
+* Light Ray (Foreground)
+* * A light ray object, renders above tiles
 #
-Prism Spawn Location
-Prism spawn location object item, appears when the player walks into the Prism Spawn Region object
+* Light Ray
+* * A light ray object, renders below tiles
+#
+* Medical Cabinet
+* * A
+#
+* Medical Thing (Inactive)
+* * A
+#
+* Miner’s Escape Pod
+* Miners Escape Pod present in Magma Barracks’s Direseeker spot, has no use and is purely cosmetic
+#
+* Monitor
+* * Monitor Object present in the final stage of the game, used as a decoration
 
-Fields
-Achievement Name = achievement
+* Fields
+* * Sprite = sprite
 #
-Prism Spawn Region
-Prism spawn region collision object, when the player collides with it, it reveals the Prism Spawn Location object item
+* Mu Construct Spawn Location
+* * Mu Contruct Spawn location present in Desolate Forest, does not appear if Mu Construct is already unlocked
+#
+* Mushrum
+* * A
+#
+* NO NAV HERE
+* * Prevents enemies from walking past this object
+#
+* Prism Spawn Location
+* * Prism spawn location object item, appears when the player walks into the Prism Spawn Region object
 
-Fields
-Width = number
-Height = number
+* Fields
+* * Achievement Name = achievement
 #
-Providence Fight Activator
-Object responsible for initiating the providence fight, present in the final stage of the game
-#
-Random Enemy Corpse
-Chooses from any corpse in the game except bosses, present in the unused outro of the game (the RoR1 outro)
-#
-Robomando Spawn Point
-Won’t show up unless the steps for the robomando achievement have been done,
-#
-Secret Decoration
-A
-#
-Cutscene Ship Cargo Head
-A
-#
-Cutscene Ship Cargo
-A
-#
-Fire Particle Emitter
-A
-#
-Ship Hologram Projector
-UES Contact Light hologram, shows a part of the ship the player is currently in when the player stands on top of it
+* Prism Spawn Region
+* * Prism spawn region collision object, when the player collides with it, it reveals the Prism Spawn Location object item
 
-Fields
-Pointer X (in pixels) = number
-Pointer Y (in pixels) = number
-Sprite = sprite
-Hologram Sprite = sprite
-Projection Sprite = sprite
+* Fields
+* * Width = number
+* * Height = number
 #
-Golem Shrine
-A
+* Providence Fight Activator
+* * Object responsible for initiating the providence fight, present in the final stage of the game
 #
-Health Shrine
-A
+* Random Enemy Corpse
+* * Chooses from any corpse in the game except bosses, present in the unused outro of the game (the RoR1 outro)
 #
-Imp Shrine
-A
+* Robomando Spawn Point
+* * Won’t show up unless the steps for the robomando achievement have been done.
 #
-Rock Shrine
-A
+* Secret Decoration
+* * A
 #
-Providence Shrine
-A
+* Cutscene Ship Cargo Head
+* * A
 #
-Slowing Tile
-Slowing Tiles present in Hive Cluster
+* Cutscene Ship Cargo
+* * A
 #
-GameEnd Escaping Ship
-Unused outro object
+* Fire Particle Emitter
+* * A
 #
-Spinning Chest
-A
-#
-Teleporter (Stage Entrance)
-Teleporter used when entering a stage, when placed it will act as a set spawn point for the players (used very commonly in Providence Trials)
+* Ship Hologram Projector
+* * UES Contact Light hologram, shows a part of the ship the player is currently in when the player stands on top of it
 
-Fields
-Subimage (from 0) = number
+* Fields
+* * Pointer X (in pixels) = number
+* * Pointer Y (in pixels) = number
+* * Sprite = sprite
+* * Hologram Sprite = sprite
+* * Projection Sprite = sprite
 #
-Exit Teleporter
-Activatable Teleporter, Spawns a Boss
+* Golem Shrine
+* * A
+#
+* Health Shrine
+* * A
+#
+* Imp Shrine
+* * A
+#
+* Rock Shrine
+* * A
+#
+* Providence Shrine
+* * A
+#
+* Slowing Tile
+* * Slowing Tiles present in Hive Cluster
+#
+* GameEnd Escaping Ship
+* * Unused outro object
+#
+* Spinning Chest
+* * A
+#
+* Teleporter (Stage Entrance)
+* * Teleporter used when entering a stage, when placed it will act as a set spawn point for the players (used very commonly in Providence Trials)
 
-Fields
-Max Time (Frames) = number
+* Fields
+* * Subimage (from 0) = number
 #
-Tempus Artifact Spawn
-Tempus artifact spawn present in Temple of the Elders, closes after 20 minutes
-#
-Toxin Unlock Chest
-Hidden Toxin unlock chest on the final stage of the game
-#
-Water
-Water object used in Sunken Tombs
-#
-Waterfall
-Waterfall object used as decoration
+* Exit Teleporter
+* * Activatable Teleporter, Spawns a Boss
 
-Fields
-Height (Pixels, multiple of 16) = number
-Extra width (Pixels, multiple of 10) = number
+* Fields
+* * Max Time (Frames) = number
+#
+* Tempus Artifact Spawn
+* * Tempus artifact spawn present in Temple of the Elders, closes after 20 minutes
+#
+* Toxin Unlock Chest
+* * Hidden Toxin unlock chest on the final stage of the game
+#
+* Water
+* * Water object used in Sunken Tombs
+#
+* Waterfall
+* * Waterfall object used as decoration
+
+* Fields
+* * Height (Pixels, multiple of 16) = number
+* * Extra width (Pixels, multiple of 10) = number
