@@ -40,5 +40,5 @@
 # ![FISO_icon](https://i.imgur.com/AAuvZa6.png)
 
 ## Controls
-Left Mouse Button - Draw Collisions
-Right Mouse Button - Delete/Erase Collisions
+* Left Mouse Button - Draw Collisions
+* Right Mouse Button - Delete/Erase Collisions
