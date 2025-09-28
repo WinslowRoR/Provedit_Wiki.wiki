@@ -3,6 +3,8 @@
 
 * WASD / Middle Mouse Button - Camera Movement
 
+#
+
 1 - Tile Mode
 ![tile mode icon](https://i.imgur.com/k9tA0QJ.png)
 2 - Collision Mode
