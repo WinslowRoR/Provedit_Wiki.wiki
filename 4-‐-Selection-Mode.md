@@ -1,4 +1,4 @@
-# Select Tool
+# Selector Tool
 ## Options
 * Copy Tiles
 * Copy Objects
