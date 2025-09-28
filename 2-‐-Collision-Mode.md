@@ -13,7 +13,7 @@
 * * This collision is used for ropes, ladders and other climbable tiles
 
 * * NOTE: When having ropes inside terrain it is best to seal them with a Walls / Ceilings collision to prevent players going out of bounds!!!
-
+# ![R_icon](https://i.imgur.com/hOuZWZF.png)
 
 * Boss Spawn Region
 * * This collision is used for spawning bosses like Colossus, Ancient Wisp, Lynx Totem and Ifrit
