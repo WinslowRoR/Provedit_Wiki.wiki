@@ -10,7 +10,8 @@
 * * Left Mouse Button - Select tile in tileset
 * * Hold Left Mouse Button - Drag to select more than one tile
 * * Ctrl + Left Mouse Button - Advanced tile selection
-- Workspace
-- -
+* Workspace
+* * Left Mouse Button - Place/Draw a Tile
+* * Right Mouse Button - Delete/Erase a Tile
 ## Misc
 * Clicking on the top left corner of the Selection Area and dragging it around will allow you to resize the window
