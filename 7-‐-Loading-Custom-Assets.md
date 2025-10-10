@@ -14,3 +14,4 @@
 ## Loading custom tilesets/assets in-game
 * When loading your map assets into the game make sure they load in *before* the .rorlvl itself! This is because when a .rorlvl file is loaded in it looks for all the assets, if it can't find them it will error.
 * For loading assets into RoRR use the [Resources Function](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Resources)
+* For further information on how to put your stage into RoRR please look at the [RoRR Modding Toolkit Stage page](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage)
