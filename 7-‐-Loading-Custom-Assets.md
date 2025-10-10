@@ -1,3 +1,7 @@
+## Basic Info
+* Here you are required to have atleast a *little* amount of knowledge about coding!!! (Specifically .lua and .json !!!)
+* Any text editor is good for the .json and .lua files but I personally recommend [Visual Studio Code](https://code.visualstudio.com) or [Notepad++](https://notepad-plus-plus.org)
+
 ## Loading custom assets into Provedit
 * All of provedit’s assets are loaded in with .json files. To load an asset into provedit you need to have an .png and a .json file of your asset in provedit’s directory 
 * (rorr-provedit/resources/editor/tilesets) 
