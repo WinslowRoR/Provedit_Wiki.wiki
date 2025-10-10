@@ -13,3 +13,8 @@
 # ![example_files](https://i.imgur.com/arNt5Sj.png)
 ## Loading custom tilesets/assets in-game
 * When loading your map assets into the game make sure they load in *before* the .rorlvl itself! This is because when a .rorlvl file is loaded in it looks for all the assets, if it can't find them it will error.
+* For Tilesets, Backgrounds and other sprites use
+```lua
+Resources.sprite_load(Namespace, SpriteName, path.combine(path), frames, xorigin, yorigin)
+```
+* (Note that the xorigin and yorigin should always be 0 for tilesets and backgrounds!!!)
