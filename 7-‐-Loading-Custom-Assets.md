@@ -15,4 +15,4 @@
 * When loading your map assets into the game make sure they load in *before* the .rorlvl itself! This is because when a .rorlvl file is loaded in it looks for all the assets, if it can't find them it will error.
 * For loading assets into RoRR using RoRR Modding Toolkit use the [Resources Function](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Resources)
 * For loading assets using ReturnsAPI use the [Sprites Function](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Sprite) 
-* For further information on how to put your stage into RoRR please look at the [RoRR Modding Toolkit Stage page](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage)
+* For further information on how to put your stage into RoRR please look at the [RoRR Modding Toolkit Stage page](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage) or [ReturnsAPI Stage page](https://github.com/ReturnsAPI/ReturnsAPI/wiki/Stage) (Depends on which you're using to code your mod!)
